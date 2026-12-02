@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HotelApp — Logiciel de gestion des hôtels et motels</title>
+    <meta name="description" content="HotelApp : logiciel de gestion des hôtels, motels, auberges et résidences — réservations, check-in/check-out, fiche de police, facturation, caisse, Mobile Money, ménage, stock et personnel." />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<header class="entete">
+    <div class="conteneur">
+        <a class="marque" href="index.html"><img src="assets/logo.svg" alt="" /> HotelApp</a>
+        <div class="liens-legaux-mobile"><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions</a></div>
+        <button class="menu-mobile" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('ouvert')"><i class="bi bi-list"></i></button>
+        <nav class="nav">
+            <a href="index.html#fonctionnalites">Fonctionnalités</a>
+            <a href="index.html#avantages">Avantages</a>
+            <a href="confidentialite.html">Confidentialité</a>
+            <a href="conditions.html">Conditions</a>
+            <a href="index.html#contact" class="bouton bouton-bleu">Demander une démo</a>
+        </nav>
+    </div>
+</header>
+
+<section class="heros">
+    <div class="conteneur">
+        <div>
+            <h1>Gérez votre hôtel <span>simplement</span>, de la réservation à la facture.</h1>
+            <p>HotelApp réunit dans un seul logiciel la réception, les chambres, la facturation, la caisse, le restaurant et le bar,
+               le ménage, le stock et le personnel. Pensé pour les hôtels, motels, auberges et résidences d'Afrique de l'Ouest.</p>
+            <div class="actions">
+                <a class="bouton bouton-or" href="#contact"><i class="bi bi-calendar-check"></i> Demander une démonstration</a>
+                <a class="bouton bouton-contour" href="#fonctionnalites">Découvrir les fonctionnalités</a>
+            </div>
+            <div class="badges">
+                <span><i class="bi bi-phone"></i> Mobile Money</span>
+                <span><i class="bi bi-file-earmark-person"></i> Fiche de police</span>
+                <span><i class="bi bi-clock-history"></i> Passages et tarifs horaires</span>
+                <span><i class="bi bi-building"></i> Multi-établissements</span>
+            </div>
+        </div>
+        <div class="maquette" aria-hidden="true">
+            <div class="maquette-barre"><i></i><i></i><i></i>&nbsp; HotelApp — Plan des chambres</div>
+            <div class="maquette-corps">
+                <div class="maquette-titre">Étage 1</div>
+                <div class="grille-ch">
+                    <div class="ch" style="--c:#16a34a"><b>101</b><small>Libre</small></div>
+                    <div class="ch" style="--c:#dc2626"><b>102</b><small>Occupée</small></div>
+                    <div class="ch" style="--c:#2563eb"><b>103</b><small>Réservée</small></div>
+                    <div class="ch" style="--c:#dc2626"><b>104</b><small>Occupée</small></div>
+                    <div class="ch" style="--c:#d97706"><b>105</b><small>Sale</small></div>
+                    <div class="ch" style="--c:#16a34a"><b>106</b><small>Libre</small></div>
+                    <div class="ch" style="--c:#dc2626"><b>107</b><small>Occupée</small></div>
+                    <div class="ch" style="--c:#6b7280"><b>108</b><small>Maintenance</small></div>
+                </div>
+                <div class="kpi">
+                    <div style="--c:#0b3d5c"><strong>72 %</strong>Occupation</div>
+                    <div style="--c:#16a34a"><strong>4</strong>Arrivées</div>
+                    <div style="--c:#d97706"><strong>3</strong>Départs</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="fonctionnalites">
+    <div class="conteneur">
+        <div class="titre-section">
+            <div class="sur-titre">Fonctionnalités</div>
+            <h2>Tout votre établissement dans un seul outil</h2>
+            <p>Chaque module est relié aux autres : un check-out crée la facture, encaisse le client, libère la chambre et envoie le ménage.</p>
+        </div>
+        <div class="grille-3">
+            <div class="carte" style="--c:#2563eb"><div class="icone"><i class="bi bi-bell"></i></div>
+                <h3>Réception</h3>
+                <p>Planning visuel des chambres, réservations avec acompte, check-in en quelques clics, séjours en cours, prolongation et changement de chambre.</p></div>
+            <div class="carte" style="--c:#16a34a"><div class="icone"><i class="bi bi-door-open"></i></div>
+                <h3>Chambres et tarifs</h3>
+                <p>Types de chambres, équipements, saisons. Tarifs à la nuitée, au passage, à l'heure, à la semaine ou au mois : idéal pour les motels.</p></div>
+            <div class="carte" style="--c:#0891b2"><div class="icone"><i class="bi bi-file-earmark-person"></i></div>
+                <h3>Clients et fiche de police</h3>
+                <p>Fichier clients avec pièce d'identité, clients VIP, liste noire, entreprises clientes avec remise et crédit. Fiche de police et registre des voyageurs imprimables.</p></div>
+            <div class="carte" style="--c:#b45309"><div class="icone"><i class="bi bi-cup-hot"></i></div>
+                <h3>Restaurant, bar, minibar</h3>
+                <p>Écran de caisse rapide : consommations sur la note de la chambre ou vente directe, avec sortie automatique du stock.</p></div>
+            <div class="carte" style="--c:#0b3d5c"><div class="icone"><i class="bi bi-receipt"></i></div>
+                <h3>Facturation</h3>
+                <p>Facture automatique au départ (hébergement, consommations, TVA, taxe de séjour, remises), paiements partiels, créances, reçus avec montant en lettres.</p></div>
+            <div class="carte" style="--c:#7c3aed"><div class="icone"><i class="bi bi-safe"></i></div>
+                <h3>Caisse</h3>
+                <p>Ouverture et clôture de caisse avec calcul de l'écart, dépenses, état de caisse par mode de paiement : Espèces, MTN MoMo, Moov Money, Celtiis Cash…</p></div>
+            <div class="carte" style="--c:#d97706"><div class="icone"><i class="bi bi-stars"></i></div>
+                <h3>Ménage et maintenance</h3>
+                <p>Tâches de ménage créées automatiquement, suivi par employé, signalement des pannes avec blocage de la chambre jusqu'à la réparation.</p></div>
+            <div class="carte" style="--c:#dc2626"><div class="icone"><i class="bi bi-box-seam"></i></div>
+                <h3>Stock et achats</h3>
+                <p>Produits, fournisseurs, achats avec entrée en stock, paiement des fournisseurs, alertes de stock bas et inventaire.</p></div>
+            <div class="carte" style="--c:#14628f"><div class="icone"><i class="bi bi-people"></i></div>
+                <h3>Personnel</h3>
+                <p>Employés, planning par équipes (matin, soir, nuit), présences, salaires du mois et bulletins de paie.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="avantages" class="section-grise">
+    <div class="conteneur">
+        <div class="titre-section">
+            <div class="sur-titre">Pourquoi HotelApp</div>
+            <h2>Conçu pour le terrain</h2>
+        </div>
+        <div class="grille-4">
+            <div class="carte" style="--c:#0b3d5c"><div class="icone"><i class="bi bi-speedometer2"></i></div>
+                <h3>Tableaux de bord</h3><p>Taux d'occupation, prix moyen par nuit, revenu par chambre, recettes et dépenses mois par mois.</p></div>
+            <div class="carte" style="--c:#16a34a"><div class="icone"><i class="bi bi-shield-lock"></i></div>
+                <h3>Droits par rôle</h3><p>Gérant, réceptionniste, caissier, gouvernante… chacun ne voit et ne fait que ce qui le concerne.</p></div>
+            <div class="carte" style="--c:#d97706"><div class="icone"><i class="bi bi-journal-text"></i></div>
+                <h3>Traçabilité</h3><p>Journal des connexions et de toutes les actions : qui a fait quoi, et quand.</p></div>
+            <div class="carte" style="--c:#7c3aed"><div class="icone"><i class="bi bi-laptop"></i></div>
+                <h3>Sur PC et mobile</h3><p>Utilisable depuis un navigateur, à la réception comme sur le téléphone du gérant.</p></div>
+        </div>
+
+        <div class="titre-section" style="margin-top:60px">
+            <div class="sur-titre">Pour qui</div>
+            <h2>Adapté à chaque type d'établissement</h2>
+        </div>
+        <div class="grille-4">
+            <div class="carte public" style="--c:#0b3d5c"><div class="icone"><i class="bi bi-building"></i></div><h3>Hôtels</h3><p>De quelques chambres à plusieurs bâtiments.</p></div>
+            <div class="carte public" style="--c:#14628f"><div class="icone"><i class="bi bi-clock"></i></div><h3>Motels</h3><p>Passages et tarifs horaires gérés nativement.</p></div>
+            <div class="carte public" style="--c:#16a34a"><div class="icone"><i class="bi bi-house-heart"></i></div><h3>Auberges et maisons d'hôtes</h3><p>Simple à prendre en main.</p></div>
+            <div class="carte public" style="--c:#b45309"><div class="icone"><i class="bi bi-buildings"></i></div><h3>Résidences meublées</h3><p>Séjours à la semaine ou au mois.</p></div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="conteneur">
+        <div class="titre-section">
+            <div class="sur-titre">Mise en service</div>
+            <h2>Comment ça se passe</h2>
+        </div>
+        <div class="etapes">
+            <div class="etape"><h3>Démonstration</h3><p>Nous vous présentons HotelApp avec des exemples proches de votre établissement.</p></div>
+            <div class="etape"><h3>Installation</h3><p>Installation sur votre ordinateur ou votre serveur, paramétrage de vos chambres, tarifs et utilisateurs.</p></div>
+            <div class="etape"><h3>Formation</h3><p>Prise en main avec votre équipe : réception, caisse, ménage, gérance.</p></div>
+            <div class="etape"><h3>Accompagnement</h3><p>Assistance, mises à jour et évolutions selon vos besoins.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+    <div class="conteneur">
+        <div class="contact">
+            <h2>Envie de voir HotelApp en action ?</h2>
+            <p>Écrivez-nous pour une démonstration, un devis ou toute question.</p>
+            <a class="bouton bouton-or" href="mailto:benitossavi@ymail.com?subject=Demande%20de%20d%C3%A9monstration%20HotelApp"><i class="bi bi-envelope"></i> benitossavi@ymail.com</a>
+        </div>
+    </div>
+</section>
+<footer class="pied">
+    <div class="conteneur">
+        <div>
+            <a class="marque" href="index.html"><img src="assets/logo.svg" alt="" style="width:32px;height:32px" /> HotelApp</a>
+            <div class="mt-1" style="margin-top:8px">Logiciel de gestion des hôtels et motels.</div>
+        </div>
+        <div class="pied-liens">
+            <a href="index.html#fonctionnalites">Fonctionnalités</a>
+            <a href="confidentialite.html">Politique de confidentialité</a>
+            <a href="conditions.html">Conditions d&#39;utilisation</a>
+            <a href="mailto:benitossavi@ymail.com"><i class="bi bi-envelope"></i> benitossavi@ymail.com</a>
+        </div>
+        <div class="pied-bas">© <span id="annee"></span> HotelApp — Tous droits réservés.</div>
+    </div>
+</footer>
+<script>document.getElementById("annee").textContent = new Date().getFullYear();</script>
+</body>
+</html>
